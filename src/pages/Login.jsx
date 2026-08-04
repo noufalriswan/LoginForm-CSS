@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import "./Login.css";
 import {
-    FaArrowRight,
     FaGoogle,
     FaApple,
     FaEye,
@@ -10,7 +9,6 @@ import {
 import background1 from "../assets/background-image1.png";
 import background2 from "../assets/background-image2.png";
 import background3 from "../assets/background-image3.png";
-import backgroundVideo from "../assets/background.mp4";
 
 export default function Login() {
 
@@ -48,16 +46,6 @@ export default function Login() {
 
     return (
         <div className="login-page">
-            <video
-                autoPlay
-                loop
-                muted
-                playsInline
-                className="background-video"
-            >
-                <source src={backgroundVideo} type="video/mp4" />
-            </video>
-            
             <div className="login-container">
                 <div className="left-panel">
                     <img
