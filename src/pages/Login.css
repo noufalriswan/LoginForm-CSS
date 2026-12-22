@@ -19,9 +19,7 @@
 body {
   background: #0d0a1a;
 }
-
 /* PAGE + ANIMATED COLOUR BLOBS */
-
 .login-page {
   position: relative;
   height: 100vh;
@@ -86,7 +84,6 @@ body {
 }
 
 /* CARD */
-
 .login-container {
   position: relative;
   z-index: 2;
@@ -117,9 +114,7 @@ body {
     transform: none;
   }
 }
-
 /* LEFT: CROSSFADE SLIDESHOW */
-
 .left-panel {
   width: 50%;
   position: relative;
@@ -243,7 +238,6 @@ body {
 }
 
 /* RIGHT: FORM */
-
 .right-panel {
   width: 50%;
   padding: clamp(20px, 4vh, 50px) clamp(24px, 4vw, 60px);
@@ -499,7 +493,6 @@ input:focus {
 }
 
 /* HIDE SCROLLBARS (content can still scroll on small screens) */
-
 html,
 body,
 .right-panel {
