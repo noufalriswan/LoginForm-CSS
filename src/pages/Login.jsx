@@ -18,7 +18,7 @@ export default function Login() {
     const [currentSlide, setCurrentSlide] = useState(0);
     const [showPassword, setShowPassword] = useState(false);
 
-    // Restarts whenever the slide changes, so clicking a dot resets the timer.
+    //Restarts whenever the slide changes, so clicking a dot resets the timer.
     useEffect(() => {
         const timer = setTimeout(() => {
             setCurrentSlide((prev) => (prev + 1) % slides.length);
@@ -31,7 +31,6 @@ export default function Login() {
             <div className="blob blob-1" />
             <div className="blob blob-2" />
             <div className="blob blob-3" />
-
             <div className="login-container">
                 <div className="left-panel">
                     {slides.map((slide, index) => (
@@ -43,7 +42,6 @@ export default function Login() {
                         />
                     ))}
                     <div className="left-overlay" />
-
                     <div className="left-content">
                         <h2 key={currentSlide}>
                             <span>{slides[currentSlide].title}</span>
@@ -63,7 +61,6 @@ export default function Login() {
                         </div>
                     </div>
                 </div>
-
                 <div className="right-panel">
                     <h1>Create an account</h1>
                     <p className="subtitle">
